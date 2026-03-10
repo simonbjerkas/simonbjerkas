@@ -1,10 +1,9 @@
 # Hi, I'm Simon Bjerkås
 
-Software developer focused on building modern web applications, developer
-tooling, and systems with a strong emphasis on clean design and maintainable
-code.
+I build modern web apps, explore systems programming with Rust, and care a lot
+about writing software that feels clean, useful, and well put together.
 
-## What I work with
+## What I'm into
 
 - TypeScript and JavaScript
 - Rust
@@ -12,29 +11,27 @@ code.
 - Node.js
 - Developer tooling and full-stack products
 
-## Selected Projects
+## Featured work
 
 ### [Cinemate](https://github.com/simonbjerkas/cinemate)
-A modern movie-focused application built with TypeScript.
+A movie-focused web app built with TypeScript and modern frontend tooling.
 
 ### [shell-rust](https://github.com/simonbjerkas/shell-rust)
-A shell project exploring systems programming concepts in Rust.
+A Rust shell project exploring parsing, processes, and command execution.
 
-### [http-server-rust](https://github.com/simonbjerkas/http-server-rust)
-A lightweight HTTP server built in Rust to deepen understanding of networking
-and backend fundamentals.
+### [portfolio](https://github.com/simonbjerkas/portfolio)
+The source code for my personal website and portfolio.
 
-### [git-rust](https://github.com/simonbjerkas/git-rust)
-A Rust-based implementation inspired by Git internals and version control
-concepts.
+### [dotfiles](https://github.com/simonbjerkas/dotfiles)
+My development environment setup, shell configuration, and terminal tooling.
 
-## Current Focus
+## Right now
 
 - Building polished full-stack applications
-- Improving systems-level skills with Rust
-- Creating projects with strong developer experience and clean architecture
+- Going deeper into Rust and systems-level concepts
+- Paying attention to developer experience and UI details
 
-## Links
+## Elsewhere
 
 - Website: [simonbjerkas.com](https://www.simonbjerkas.com)
 - GitHub: [@simonbjerkas](https://github.com/simonbjerkas)
